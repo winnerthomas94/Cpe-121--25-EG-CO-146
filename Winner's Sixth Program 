@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+int main ()
+{
+	cout<<"Dream big everyday." <<endl;
+	cout<<"Learn something new." <<endl;
+	cout<<"Work hard with patience." <<endl;
+	cout<<"Success will come to you." <<endl;
+	return  0; 
+	}
+	

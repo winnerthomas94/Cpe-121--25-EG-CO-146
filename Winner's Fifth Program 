@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+	// This cout statement prints a welcome message.
+	cout<<"Welcome to C++ Programming!" << endl;
+	// This cout statement prints the student's ' name.
+	cout<<"Name: Thomas, Winner Joseph" <<endl;
+	// This cout statement prints the student's department.
+	cout<<"Department:Computer Engineering"<< endl;
+	return 0;
+}
+	

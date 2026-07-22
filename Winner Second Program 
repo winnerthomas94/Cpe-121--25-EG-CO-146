@@ -1,0 +1,10 @@
+#include <iostream>
+	using namespace std;
+	
+	int main ()
+{
+	cout <<"Full Name: Thomas, Winner  Joseph "   <<endl ;
+	cout  <<"Matriculation Number: 25/EG/CO/146" <<endl ;
+	cout  << "Department: Computer Engineering"  <<endl;
+	return 0;
+}
